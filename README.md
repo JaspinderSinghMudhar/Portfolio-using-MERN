@@ -11,7 +11,9 @@ My personal portfolio, rebuilt from WordPress as a full-stack **MERN** app: a Re
 
 A 44-second walkthrough of the live site: hero, technologies, about, experience, the 3D project sphere and the multi-step contact form.
 
-<video controls src="https://github.com/JaspinderSinghMudhar/Portfolio-using-MERN/raw/refs/heads/main/Portfolio/public/demo.mp4" title="ttps://github.com/JaspinderSinghMudhar/Portfolio-using-MERN/raw/refs/heads/main/Portfolio/public/demo.mp4"></video>
+[![Portfolio demo walkthrough]](https://jaspinder-singh.com/wp-content/uploads/2026/12/demo-4-1.mp4)
+
+*Click the preview to watch the full-quality video ([demo.mp4](https://jaspinder-singh.com/wp-content/uploads/2026/12/demo-4-1.mp4)).*
 
 ## About
 
