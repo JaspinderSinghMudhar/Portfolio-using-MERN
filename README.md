@@ -3,7 +3,9 @@
 My personal portfolio, as a full-stack **MERN** app: a React front end with animated [React Bits](https://reactbits.dev/) components, backed by an Express API and a MongoDB Atlas database.
 
 **Live site:** https://react.jaspinder-singh.com/
+
 **Mirror site:** https://portfolio-react-cym6.onrender.com/
+
 **Original WordPress site:** https://jaspinder-singh.com/
 
 ![Portfolio full-page desktop preview](https://raw.githubusercontent.com/JaspinderSinghMudhar/Portfolio-using-MERN/refs/heads/main/Portfolio/public/page.png)
